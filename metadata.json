@@ -1,0 +1,6 @@
+{
+  "name": "Mister Wok Parklands",
+  "description": "Authentic Halal-Assured Wok Cuisine since 2004 in Parklands, Nairobi. Online ordering, table reservations, menu, reviews and location.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
